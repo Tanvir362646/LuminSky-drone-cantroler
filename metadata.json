@@ -1,0 +1,6 @@
+{
+  "name": "LuminSky Drone Show",
+  "description": "Interactive night-sky drone light show simulator turning any portrait into a choreographed 3D swarm with fireworks and real-time speech-to-speech translation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
